@@ -1,164 +1,94 @@
-import csv
 import json
 import os
-from datetime import datetime
 import streamlit as st
 
-# Custom Page Configuration
-st.set_page_config(
-    page_title="MR KP Mohulatsi Quizz", page_icon="🧬", layout="centered"
-)
+st.set_page_config(page_title="Grade 11 Life Sciences Quiz", page_icon="🧬")
 
-TOPICS_DIR = "topics"
-SCORES_FILE = "scores.csv"
+st.title("🧬 Grade 11 Life Sciences Quiz")
 
-
-def init_scores_file():
-    if not os.path.exists(SCORES_FILE):
-        with open(SCORES_FILE, "w", newline="") as f:
-            writer = csv.writer(f)
-            writer.writerow(["Date", "User", "Topic", "Score", "Total"])
-
-
-def get_available_topics():
-    if not os.path.exists(TOPICS_DIR):
-        os.makedirs(TOPICS_DIR)
-        return {}
-    files = [f for f in os.listdir(TOPICS_DIR) if f.endswith(".json")]
-    return {
-        f.replace(".json", "").replace("_", " ").title(): os.path.join(
-            TOPICS_DIR, f
-        )
-        for f in files
-    }
-
-
-def save_score(user_name, topic, score, total):
-    init_scores_file()
-    with open(SCORES_FILE, "a", newline="") as f:
-        writer = csv.writer(f)
-        writer.writerow(
-            [
-                datetime.now().strftime("%Y-%m-%d %H:%M"),
-                user_name,
-                topic,
-                score,
-                total,
-            ]
-        )
-
-
-topics = get_available_topics()
-
-# Custom Header
-st.title("🧬 MR KP Mohulatsi Quizz")
-
-# Sidebar
-st.sidebar.title("🎮 Quiz Options")
-user_name = st.sidebar.text_input("Enter Student Name:", value="Student")
-
-if topics:
-    selected_topic_name = st.sidebar.selectbox(
-        "Choose Topic:", list(topics.keys())
-    )
-    topic_path = topics[selected_topic_name]
-else:
-    st.error(
-        "No question files found! Please add a .json file into the 'topics' folder."
-    )
-    st.stop()
-
-# Track active topic state
-if (
-    "active_topic" not in st.session_state
-    or st.session_state.active_topic != selected_topic_name
-):
-    st.session_state.active_topic = selected_topic_name
+# Initialize Session State Variables
+if "current_index" not in st.session_state:
     st.session_state.current_index = 0
+if "score" not in st.session_state:
     st.session_state.score = 0
-    st.session_state.quiz_over = False
+if "answered" not in st.session_state:
     st.session_state.answered = False
-    st.session_state.selected_option = None
 
-# Load question data
-with open(topic_path, "r") as f:
-    questions = json.load(f)
+# Load Questions
+topic_file = "topics/gaseous_exchange_grade11.json"
 
-st.subheader(f"Topic: {selected_topic_name}")
+if os.path.exists(topic_file):
+    with open(topic_file, "r") as f:
+        questions = json.load(f)
 
-if not st.session_state.quiz_over:
-    current_q = questions[st.session_state.current_index]
+    total_questions = len(questions)
 
-    st.progress(st.session_state.current_index / len(questions))
-    st.write(f"**Question {st.session_state.current_index + 1} of {len(questions)}**")
-    st.markdown(f"### {current_q['question']}")
-
-    with st.form(key=f"q_form_{st.session_state.current_index}"):
-        user_choice = st.radio(
-            "Select your answer:",
-            current_q["options"],
-            index=None,
-            disabled=st.session_state.answered,
-        )
-        submit = st.form_submit_button(
-            "Submit Answer", disabled=st.session_state.answered
-        )
-
-    if submit and user_choice:
-        st.session_state.answered = True
-        st.session_state.selected_option = user_choice
-        if user_choice == current_q["answer"]:
-            st.session_state.score += 1
-
-    if st.session_state.answered:
-        if st.session_state.selected_option == current_q["answer"]:
-            st.success("✨ Correct!")
-        else:
-            st.error(
-                f"❌ Incorrect. Correct answer: **{current_q['answer']}**"
-            )
-        st.info(f"**Explanation:** {current_q['explanation']}")
-
-        if st.button("Next Question ➡️"):
-            st.session_state.answered = False
-            st.session_state.selected_option = None
-            if st.session_state.current_index + 1 < len(questions):
-                st.session_state.current_index += 1
-            else:
-                st.session_state.quiz_over = True
-                save_score(
-                    user_name,
-                    selected_topic_name,
-                    st.session_state.score,
-                    len(questions),
-                )
-            st.rerun()
-
-else:
-    st.balloons()
-    st.success("🎉 Quiz Completed!")
-    st.metric(
-        "Final Score", f"{st.session_state.score} / {len(questions)}"
+    # Sidebar Scoreboard
+    st.sidebar.header("📊 Scoreboard")
+    st.sidebar.write(f"**Score:** {st.session_state.score} / {total_questions}")
+    st.sidebar.write(
+        f"**Progress:** Question {st.session_state.current_index + 1} of {total_questions}"
     )
 
-    if st.button("Restart Quiz 🔄"):
-        st.session_state.current_index = 0
-        st.session_state.score = 0
-        st.session_state.quiz_over = False
-        st.session_state.answered = False
-        st.session_state.selected_option = None
-        st.rerun()
+    if st.session_state.current_index < total_questions:
+        q = questions[st.session_state.current_index]
 
-# Scoreboard Section
-st.markdown("---")
-st.header("📊 Student Score History")
-if os.path.exists(SCORES_FILE):
-    import pandas as pd
+        st.subheader(
+            f"Question {st.session_state.current_index + 1} of {total_questions}"
+        )
+        st.write(q["question"])
 
-    df = pd.read_csv(SCORES_FILE)
-    if not df.empty:
-        st.dataframe(df.sort_values(by="Date", ascending=False), use_container_width=True)
+        user_choice = st.radio(
+            "Select your answer:", q["options"], key=st.session_state.current_index
+        )
+
+        if not st.session_state.answered:
+            if st.button("Submit Answer"):
+                st.session_state.answered = True
+                if user_choice == q["answer"]:
+                    st.session_state.score += 1
+                    st.success("✅ Correct!")
+                else:
+                    st.error(f"❌ Incorrect. Correct answer: **{q['answer']}**")
+
+                st.info(f"**Explanation:** {q['explanation']}")
+                st.rerun()
+        else:
+            if user_choice == q["answer"]:
+                st.success("✅ Correct!")
+            else:
+                st.error(f"❌ Incorrect. Correct answer: **{q['answer']}**")
+
+            st.info(f"**Explanation:** {q['explanation']}")
+
+            if st.button("Next Question ➔"):
+                st.session_state.current_index += 1
+                st.session_state.answered = False
+                st.rerun()
     else:
-        st.write("No scores recorded yet.")
+        # Quiz Completion Screen
+        st.balloons()
+        st.title("🎉 Quiz Completed!")
+        final_score = st.session_state.score
+        percentage = round((final_score / total_questions) * 100, 1)
+
+        st.metric(
+            label="Final Score",
+            value=f"{final_score} / {total_questions}",
+            delta=f"{percentage}%",
+        )
+
+        if percentage >= 75:
+            st.success("Outstanding performance! Outstanding grasp of the subject.")
+        elif percentage >= 50:
+            st.warning("Good job! Keep reviewing to push for a top mark.")
+        else:
+            st.error("Keep practicing! Go back over your notes and try again.")
+
+        if st.button("Restart Quiz"):
+            st.session_state.current_index = 0
+            st.session_state.score = 0
+            st.session_state.answered = False
+            st.rerun()
 else:
-    st.write("No scores recorded yet.")
+    st.error("Question dataset not found. Check repository folder structure.")
