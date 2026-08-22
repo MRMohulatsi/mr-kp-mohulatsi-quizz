@@ -298,8 +298,7 @@
     "options": ["Glycolysis", "Krebs cycle", "Electron transport chain", "Oxidative phosphorylation"],
     "answer": "Glycolysis",
     "explanation": "Glycolysis does not require oxygen to split glucose and operates in both cellular respiration pathways."
-  }
-]
+  },
 {
     "question": "Which component of the respiratory system is commonly referred to as the voice box?",
     "options": ["Pharynx", "Larynx", "Trachea", "Esophagus"],
