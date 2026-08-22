@@ -2,12 +2,14 @@
   {
     "question": "Which structure in the human respiratory system prevents food from entering the trachea during swallowing?",
     "options": ["Epiglottis", "Larynx", "Bronchus", "Alveolus"],
-    "answer": "Epiglottis"
+    "answer": "Epiglottis",
+    "explanation": "The epiglottis is a flap of cartilage that covers the trachea during swallowing to prevent food and liquids from entering the lungs."
   },
   {
     "question": "In humans, gaseous exchange occurs across the thin walls of the:",
     "options": ["Bronchioles", "Trachea", "Alveoli", "Pleural membrane"],
-    "answer": "Alveoli"
+    "answer": "Alveoli",
+    "explanation": "Alveoli are surrounded by blood capillaries and have extremely thin walls, making them the primary site for gaseous exchange."
   },
   {
     "question": "Which movement occurs during inhalation in humans?",
@@ -17,12 +19,14 @@
       "Ribcage moves downwards and inwards",
       "Volume of the thoracic cavity decreases"
     ],
-    "answer": "Diaphragm contracts and flattens"
+    "answer": "Diaphragm contracts and flattens",
+    "explanation": "During inhalation, the diaphragm contracts and flattens to expand the chest cavity, pulling air into the lungs."
   },
   {
     "question": "Most oxygen is transported in human blood by binding to:",
     "options": ["Blood plasma", "Hemoglobin in red blood cells", "White blood cells", "Platelets"],
-    "answer": "Hemoglobin in red blood cells"
+    "answer": "Hemoglobin in red blood cells",
+    "explanation": "Hemoglobin is an iron-rich protein in red blood cells that binds to oxygen molecules for transport throughout the body."
   },
   {
     "question": "Which adapted feature of alveoli increases the rate of gaseous exchange?",
@@ -32,6 +36,7 @@
       "A dry surface with limited blood capillaries",
       "Thick muscular walls with cartilage rings"
     ],
-    "answer": "A large surface area and thin, moist walls"
+    "answer": "A large surface area and thin, moist walls",
+    "explanation": "Thin, moist walls allow gases to dissolve and diffuse rapidly, while a large surface area maximizes diffusion rate."
   }
 ]
