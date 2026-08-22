@@ -300,3 +300,304 @@
     "explanation": "Glycolysis does not require oxygen to split glucose and operates in both cellular respiration pathways."
   }
 ]
+{
+    "question": "Which component of the respiratory system is commonly referred to as the voice box?",
+    "options": ["Pharynx", "Larynx", "Trachea", "Esophagus"],
+    "answer": "Larynx",
+    "explanation": "The larynx contains the vocal cords which vibrate to produce sound as air passes over them."
+  },
+  {
+    "question": "What is the primary function of cellular respiration?",
+    "options": ["To produce oxygen", "To generate ATP energy from nutrient molecules", "To absorb water", "To eliminate nitrogenous wastes"],
+    "answer": "To generate ATP energy from nutrient molecules",
+    "explanation": "Respiration breaks down organic molecules to trap energy in the usable chemical form of ATP."
+  },
+  {
+    "question": "During heavy exercise, what metabolic byproduct accumulates in human skeletal muscle cells?",
+    "options": ["Ethanol", "Lactic acid", "Uric acid", "Citric acid"],
+    "answer": "Lactic acid",
+    "explanation": "Insufficient oxygen delivery forces muscle cells into anaerobic respiration, yielding lactic acid."
+  },
+  {
+    "question": "Which structures in human lungs increase the total surface area available for gas exchange?",
+    "options": ["Alveoli", "Bronchi", "Pleural sacs", "Tracheal rings"],
+    "answer": "Alveoli",
+    "explanation": "Millions of tiny alveolar sacs aggregate to create a massive total surface area within the lungs."
+  },
+  {
+    "question": "What happens to the ribcage during exhalation?",
+    "options": ["Moves upwards and outwards", "Moves downwards and inwards", "Remains stationary", "Expands laterally"],
+    "answer": "Moves downwards and inwards",
+    "explanation": "Relaxation of the external intercostal muscles drops the ribcage inward, decreasing internal volume."
+  },
+  {
+    "question": "Which blood vessels surround the alveoli to facilitate rapid gas exchange?",
+    "options": ["Arteries", "Veins", "Capillaries", "Lymphatic vessels"],
+    "answer": "Capillaries",
+    "explanation": "A dense network of microscopic capillaries ensures blood flows directly past the alveolar walls."
+  },
+  {
+    "question": "Oxygen moves from the alveoli into the capillary blood because:",
+    "options": ["Oxygen pressure in alveoli is higher than in capillary blood", "Oxygen pressure in capillary blood is higher than in alveoli", "Active transport pumps oxygen into blood", "Blood pressure forces oxygen across"],
+    "answer": "Oxygen pressure in alveoli is higher than in capillary blood",
+    "explanation": "Gases diffuse passively down their partial pressure gradients from high to low concentration."
+  },
+  {
+    "question": "The respiratory center that controls automatic breathing in humans is located in the:",
+    "options": ["Cerebrum", "Cerebellum", "Medulla oblongata", "Hypothalamus"],
+    "answer": "Medulla oblongata",
+    "explanation": "The medulla oblongata in the brainstem automatically adjusts ventilation rate based on blood CO2 levels."
+  },
+  {
+    "question": "In plants, lenticels are predominantly located on:",
+    "options": ["Leaves", "Woody stems and roots", "Petals", "Fruit pulp"],
+    "answer": "Woody stems and roots",
+    "explanation": "Lenticels are raised pores in bark that enable gas exchange across corky plant tissues."
+  },
+  {
+    "question": "Which compound is the immediate source of energy for cell activities?",
+    "options": ["Glucose", "ATP", "Starch", "Glycogen"],
+    "answer": "ATP",
+    "explanation": "ATP (adenosine triphosphate) releases immediate energy when its terminal phosphate bond is hydrolyzed."
+  },
+  {
+    "question": "Which stage of aerobic respiration produces the highest number of ATP molecules?",
+    "options": ["Glycolysis", "Krebs cycle", "Oxidative phosphorylation", "Fermentation"],
+    "answer": "Oxidative phosphorylation",
+    "explanation": "The electron transport chain and oxidative phosphorylation generate around 32-34 ATP molecules."
+  },
+  {
+    "question": "Which feature prevents the alveolar membranes from sticking together and collapsing?",
+    "options": ["Mucus layer", "Pulmonary surfactant", "Cartilage lining", "High oxygen concentration"],
+    "answer": "Pulmonary surfactant",
+    "explanation": "Surfactant reduces liquid surface tension on alveolar walls, preventing alveolar collapse during expiration."
+  },
+  {
+    "question": "Gaseous exchange in earthworms occurs through:",
+    "options": ["Gills", "Tracheae", "Moist skin", "Lungs"],
+    "answer": "Moist skin",
+    "explanation": "Earthworms absorb oxygen directly through their thin, mucus-covered outer skin via diffusion."
+  },
+  {
+    "question": "What is the main reason plants release oxygen during the day?",
+    "options": ["Respiration rate exceeds photosynthesis rate", "Photosynthesis rate exceeds respiration rate", "Stomata remain tightly closed", "Lenticels actively pump out oxygen"],
+    "answer": "Photosynthesis rate exceeds respiration rate",
+    "explanation": "Daylight photosynthesis produces excess oxygen beyond what the plant consumes in cellular respiration."
+  },
+  {
+    "question": "The partial pressure of carbon dioxide is highest in which of the following?",
+    "options": ["Atmospheric air", "Deoxygenated tissue capillaries", "Alveolar air", "Inhaled air"],
+    "answer": "Deoxygenated tissue capillaries",
+    "explanation": "Respiring cells generate CO2 as waste, giving tissue capillaries the highest partial pressure of carbon dioxide."
+  },
+  {
+    "question": "What prevents food from entering the nasal cavity when swallowing?",
+    "options": ["Epiglottis", "Uvula and soft palate", "Tongue", "Thyroid cartilage"],
+    "answer": "Uvula and soft palate",
+    "explanation": "The uvula and soft palate elevate during swallowing to seal off the posterior nasal passages."
+  },
+  {
+    "question": "Which metabolic process occurs in the absence of oxygen?",
+    "options": ["Aerobic respiration", "Anaerobic respiration", "Oxidative phosphorylation", "Krebs cycle"],
+    "answer": "Anaerobic respiration",
+    "explanation": "Anaerobic respiration breaks down nutrient molecules to release energy without consuming oxygen."
+  },
+  {
+    "question": "How many membranes must an oxygen molecule cross to move from an alveolus into a red blood cell?",
+    "options": ["1", "2", "3", "5"],
+    "answer": "5",
+    "explanation": "Oxygen passes through the alveolar epithelium (2 membranes), capillary endothelium (2 membranes), and RBC membrane (1)."
+  },
+  {
+    "question": "Vital capacity is the sum of:",
+    "options": ["Tidal volume and residual volume", "Inspiratory reserve volume, tidal volume, and expiratory reserve volume", "Residual volume and inspiratory reserve volume", "Tidal volume only"],
+    "answer": "Inspiratory reserve volume, tidal volume, and expiratory reserve volume",
+    "explanation": "Vital capacity represents the total maximum volume of air a person can exhale after maximum inhalation."
+  },
+  {
+    "question": "Which disorder involves chronic inflammation and narrowing of the bronchioles, leading to wheezing?",
+    "options": ["Emphysema", "Asthma", "Tuberculosis", "Pneumonia"],
+    "answer": "Asthma",
+    "explanation": "Asthma triggers airway smooth muscle constriction and mucus overproduction, narrowing the bronchioles."
+  },
+  {
+    "question": "What is the principal nitrogenous waste removed by kidneys, not the lungs?",
+    "options": ["Carbon dioxide", "Urea", "Water vapor", "Heat"],
+    "answer": "Urea",
+    "explanation": "The lungs excrete volatile gaseous waste (CO2 and water vapor), while the kidneys excrete nitrogenous urea."
+  },
+  {
+    "question": "During forced exhalation, which muscles contract actively?",
+    "options": ["Diaphragm only", "Internal intercostal and abdominal muscles", "External intercostals only", "Pectoral muscles only"],
+    "answer": "Internal intercostal and abdominal muscles",
+    "explanation": "Internal intercostals pull the ribs down while abdominal muscles compress organs to force air out quickly."
+  },
+  {
+    "question": "What role do red blood cells play in carbon dioxide transport?",
+    "options": ["They convert CO2 to glucose", "They contain carbonic anhydrase to convert CO2 into bicarbonate", "They destroy CO2 molecules", "They store CO2 permanently"],
+    "answer": "They contain carbonic anhydrase to convert CO2 into bicarbonate",
+    "explanation": "Enzymes in RBCs convert CO2 into soluble bicarbonate ions for safe transport in plasma."
+  },
+  {
+    "question": "What is the primary site of gaseous exchange in bony fish?",
+    "options": ["Skin", "Gill filaments and lamellae", "Operculum cavity", "Swim bladder"],
+    "answer": "Gill filaments and lamellae",
+    "explanation": "Thin gill lamellae provide a high surface area and countercurrent flow for efficient gas exchange with water."
+  },
+  {
+    "question": "Countercurrent exchange in fish gills ensures that:",
+    "options": ["Blood and water flow in the same direction", "Diffusion gradient for oxygen is maintained along the entire capillary length", "Water flows backward into the mouth", "Oxygen absorption stops halfway"],
+    "answer": "Diffusion gradient for oxygen is maintained along the entire capillary length",
+    "explanation": "Flowing blood and water in opposite directions keeps oxygen concentration higher in water than in blood along the entire surface."
+  },
+  {
+    "question": "Which process converts glucose into two molecules of pyruvate?",
+    "options": ["Glycolysis", "Fermentation", "Photolysis", "Decarboxylation"],
+    "answer": "Glycolysis",
+    "explanation": "Glycolysis splits 6-carbon glucose into two 3-carbon pyruvate molecules in the cell cytoplasm."
+  },
+  {
+    "question": "What acid accumulates in plant tissues during prolonged flooding and anaerobic conditions?",
+    "options": ["Lactic acid", "Ethanol", "Sulfuric acid", "Formic acid"],
+    "answer": "Ethanol",
+    "explanation": "Submerged plant roots undergoing anaerobic respiration produce ethanol and carbon dioxide."
+  },
+  {
+    "question": "What causes the chest cavity volume to expand during inhalation?",
+    "options": ["Contraction of diaphragm and external intercostal muscles", "Relaxation of the diaphragm", "Contraction of internal intercostals", "Air forcing the chest open"],
+    "answer": "Contraction of diaphragm and external intercostal muscles",
+    "explanation": "Active muscle contraction lifts the ribcage and flattens the diaphragm to expand volume."
+  },
+  {
+    "question": "Which component of blood absorbs the majority of carbon dioxide directly into solution?",
+    "options": ["Hemoglobin", "Plasma", "White blood cells", "Platelets"],
+    "answer": "Plasma",
+    "explanation": "Bicarbonate ions converted from carbon dioxide dissolve readily and travel in the liquid plasma."
+  },
+  {
+    "question": "Why is the left lung slightly smaller than the right lung in humans?",
+    "options": ["To accommodate the liver", "To accommodate the heart", "To fit the stomach beneath it", "To allow room for the diaphragm"],
+    "answer": "To accommodate the heart",
+    "explanation": "The cardiac notch on the left lung provides space for the apex of the heart."
+  },
+  {
+    "question": "Which gas has approximately the same percentage in both inhaled and exhaled air?",
+    "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Water vapor"],
+    "answer": "Nitrogen",
+    "explanation": "Nitrogen gas is metabolically inert in human respiration, so its proportion remains roughly 78%."
+  },
+  {
+    "question": "An increase in blood acidity (lower pH) causes the breathing rate to:",
+    "options": ["Decrease", "Increase", "Stop completely", "Remain unchanged"],
+    "answer": "Increase",
+    "explanation": "Lower pH indicates high CO2 levels, stimulating the brainstem to increase ventilation rate to expel CO2."
+  },
+  {
+    "question": "Which structural feature keeps the human trachea from collapsing during inspiration?",
+    "options": ["Smooth muscle layers", "C-shaped cartilage rings", "Pleural fluid", "Bony plates"],
+    "answer": "C-shaped cartilage rings",
+    "explanation": "Rigid cartilage rings maintain structural integrity under negative pressure inside the trachea."
+  },
+  {
+    "question": "The cellular respiration step that requires oxygen directly is:",
+    "options": ["Glycolysis", "The electron transport chain", "Alcoholic fermentation", "Lactic acid fermentation"],
+    "answer": "The electron transport chain",
+    "explanation": "Oxygen acts as the final electron acceptor at the end of the electron transport chain."
+  },
+  {
+    "question": "How do stomata open in response to light?",
+    "options": ["Guard cells lose water and shrink", "Guard cells take up potassium ions and absorb water by osmosis", "Epidermal cells crush guard cells", "Cuticle melts"],
+    "answer": "Guard cells take up potassium ions and absorb water by osmosis",
+    "explanation": "Ion uptake lowers water potential in guard cells, drawing water in and causing them to bow open."
+  },
+  {
+    "question": "Which disease is caused by bacterial infection destroying lung tissue and forming tubercles?",
+    "options": ["Bronchitis", "Tuberculosis", "Asthma", "Emphysema"],
+    "answer": "Tuberculosis",
+    "explanation": "Mycobacterium tuberculosis attacks lung tissue, creating fibrous lesions called tubercles."
+  },
+  {
+    "question": "Where does the electron transport chain take place in eukaryotic cells?",
+    "options": ["Outer mitochondrial membrane", "Inner mitochondrial membrane (cristae)", "Mitochondrial matrix", "Cytoplasm"],
+    "answer": "Inner mitochondrial membrane (cristae)",
+    "explanation": "Proteins and enzymes of the electron transport chain are embedded in the inner mitochondrial membrane foldings."
+  },
+  {
+    "question": "What is the function of mucus produced in the respiratory tract?",
+    "options": ["To dissolve oxygen", "To trap dust, dirt, and pathogens", "To produce red blood cells", "To cool air entering lungs"],
+    "answer": "To trap dust, dirt, and pathogens",
+    "explanation": "Sticky mucus traps inhaled contaminants so cilia can transport them out of the respiratory tract."
+  },
+  {
+    "question": "During cellular respiration, energy released from glucose breakdown is stored in:",
+    "options": ["Phosphate bonds of ATP", "Hydrogen bonds of water", "Covalent bonds of CO2", "Peptide bonds of proteins"],
+    "answer": "Phosphate bonds of ATP",
+    "explanation": "Energy is stored in high-energy phosphate bonds, specifically converting ADP + Pi into ATP."
+  },
+  {
+    "question": "Which organism relies on spiracles for breathing?",
+    "options": ["Fish", "Grasshopper", "Frog", "Earthworm"],
+    "answer": "Grasshopper",
+    "explanation": "Insects like grasshoppers feature lateral body pores called spiracles leading into tracheal systems."
+  },
+  {
+    "question": "What happens to the rate of respiration when environmental temperature increases within optimal biological limits?",
+    "options": ["Decreases", "Increases", "Stops completely", "Stays constant"],
+    "answer": "Increases",
+    "explanation": "Higher temperature increases molecular kinetic energy, speeding up enzyme-catalyzed respiratory reactions."
+  },
+  {
+    "question": "Which structure connects the pharynx to the bronchi?",
+    "options": ["Esophagus", "Trachea", "Alveolus", "Larynx"],
+    "answer": "Trachea",
+    "explanation": "The trachea (windpipe) serves as the primary airway tube between the upper throat and lower bronchi."
+  },
+  {
+    "question": "What term refers to the total volume of air the lungs can hold after maximum inhalation?",
+    "options": ["Tidal volume", "Total lung capacity", "Vital capacity", "Residual volume"],
+    "answer": "Total lung capacity",
+    "explanation": "Total lung capacity is vital capacity plus residual volume (the maximum possible volume of lungs)."
+  },
+  {
+    "question": "In humans, where does deoxygenated blood coming from the heart enter the lungs?",
+    "options": ["Pulmonary vein", "Pulmonary artery", "Aorta", "Vena cava"],
+    "answer": "Pulmonary artery",
+    "explanation": "The pulmonary artery carries deoxygenated blood from the right ventricle into the lung capillaries."
+  },
+  {
+    "question": "Which respiratory structure is shared by both the digestive and respiratory systems?",
+    "options": ["Larynx", "Pharynx", "Trachea", "Esophagus"],
+    "answer": "Pharynx",
+    "explanation": "The pharynx (throat) conducts both food entering the esophagus and air entering the trachea."
+  },
+  {
+    "question": "What reaction does carbonic anhydrase catalyze in human blood capillaries?",
+    "options": ["Glucose breakdown", "Conversion of CO2 and water into carbonic acid", "Synthesis of hemoglobin", "ATP hydrolysis"],
+    "answer": "Conversion of CO2 and water into carbonic acid",
+    "explanation": "Carbonic anhydrase rapidly speeds up the reaction between CO2 and H2O in red blood cells."
+  },
+  {
+    "question": "What happens to oxygen consumption during sleep compared to intense exercise?",
+    "options": ["It increases", "It decreases", "It drops to zero", "It remains identical"],
+    "answer": "It decreases",
+    "explanation": "Lower metabolic activity during sleep reduces cellular demand for ATP and oxygen."
+  },
+  {
+    "question": "Which structural feature of plant leaves minimizes excessive water loss during gas exchange?",
+    "options": ["Stomata", "Waxy cuticle", "Spongy mesophyll", "Xylem vessels"],
+    "answer": "Waxy cuticle",
+    "explanation": "The hydrophobic waxy cuticle coats the epidermal layers to limit non-stomatal water evaporation."
+  },
+  {
+    "question": "What is the net gain of ATP molecules generated specifically by the Krebs cycle per glucose molecule?",
+    "options": ["2 ATP", "4 ATP", "32 ATP", "38 ATP"],
+    "answer": "2 ATP",
+    "explanation": "Two turns of the Krebs cycle (one for each pyruvate) generate a net total of 2 ATP molecules directly."
+  },
+  {
+    "question": "Which gas is required by green plants for daytime photosynthesis and released by them during cellular respiration?",
+    "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Methane"],
+    "answer": "Carbon dioxide",
+    "explanation": "Plants take in CO2 for photosynthesis and produce CO2 as a byproduct of cellular respiration."
+  }
+]
