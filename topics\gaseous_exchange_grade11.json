@@ -2,36 +2,301 @@
   {
     "question": "Which structure in the human respiratory system prevents food from entering the trachea during swallowing?",
     "options": ["Epiglottis", "Larynx", "Bronchus", "Alveolus"],
-    "answer": "Epiglottis"
+    "answer": "Epiglottis",
+    "explanation": "The epiglottis is a flap of cartilage that covers the entrance to the trachea during swallowing to direct food down the esophagus."
   },
   {
     "question": "In humans, gaseous exchange occurs across the thin walls of the:",
     "options": ["Bronchioles", "Trachea", "Alveoli", "Pleural membrane"],
-    "answer": "Alveoli"
+    "answer": "Alveoli",
+    "explanation": "Alveoli provide a large, moist, and thin surface surrounded by capillaries for effective gas diffusion."
   },
   {
     "question": "Which movement occurs during inhalation in humans?",
-    "options": [
-      "Diaphragm relaxes and moves upwards",
-      "Diaphragm contracts and flattens",
-      "Ribcage moves downwards and inwards",
-      "Volume of the thoracic cavity decreases"
-    ],
-    "answer": "Diaphragm contracts and flattens"
+    "options": ["Diaphragm relaxes and moves upwards", "Diaphragm contracts and flattens", "Ribcage moves downwards and inwards", "Volume of the thoracic cavity decreases"],
+    "answer": "Diaphragm contracts and flattens",
+    "explanation": "Inhalation requires active muscle contraction where the diaphragm flattens to enlarge the chest cavity."
   },
   {
     "question": "Most oxygen is transported in human blood by binding to:",
     "options": ["Blood plasma", "Hemoglobin in red blood cells", "White blood cells", "Platelets"],
-    "answer": "Hemoglobin in red blood cells"
+    "answer": "Hemoglobin in red blood cells",
+    "explanation": "Hemoglobin binds reversibly with oxygen to form oxyhemoglobin inside red blood cells."
   },
   {
     "question": "Which adapted feature of alveoli increases the rate of gaseous exchange?",
-    "options": [
-      "A small surface area and thick walls",
-      "A large surface area and thin, moist walls",
-      "A dry surface with limited blood capillaries",
-      "Thick muscular walls with cartilage rings"
-    ],
-    "answer": "A large surface area and thin, moist walls"
+    "options": ["A small surface area and thick walls", "A large surface area and thin, moist walls", "A dry surface with limited blood capillaries", "Thick muscular walls with cartilage rings"],
+    "answer": "A large surface area and thin, moist walls",
+    "explanation": "A vast surface area and thin, moist cell layers allow gas molecules to dissolve and diffuse quickly."
+  },
+  {
+    "question": "What happens to the pressure inside the thoracic cavity during exhalation?",
+    "options": ["It increases above atmospheric pressure", "It decreases below atmospheric pressure", "It remains unchanged", "It drops to zero"],
+    "answer": "It increases above atmospheric pressure",
+    "explanation": "As the chest cavity volume contracts, internal pressure rises, pushing air out of the lungs."
+  },
+  {
+    "question": "Carbon dioxide is mostly transported in human blood as:",
+    "options": ["Carbaminohemoglobin", "Bicarbonate ions in plasma", "Dissolved gas in red blood cells", "Carbonic acid in platelets"],
+    "answer": "Bicarbonate ions in plasma",
+    "explanation": "Around 70% of carbon dioxide reacts with water to form bicarbonate ions transported in the plasma."
+  },
+  {
+    "question": "Which muscle group works together with the diaphragm during deep breathing?",
+    "options": ["Intercostal muscles", "Abdominal rectus muscles", "Biceps brachii", "Smooth bronchial muscles"],
+    "answer": "Intercostal muscles",
+    "explanation": "External intercostal muscles contract to lift the ribcage upward and outward during inhalation."
+  },
+  {
+    "question": "The ring-like structures supporting the human trachea are made of:",
+    "options": ["Bone", "Cartilage", "Tendons", "Ligaments"],
+    "answer": "Cartilage",
+    "explanation": "C-shaped cartilage rings keep the trachea open and prevent it from collapsing during air pressure changes."
+  },
+  {
+    "question": "In plants, gaseous exchange primarily takes place through the:",
+    "options": ["Lenticels and stomata", "Xylem and phloem", "Root hairs and cortex", "Cuticle and mesophyll"],
+    "answer": "Lenticels and stomata",
+    "explanation": "Stomata handle gas exchange in leaves, while lenticels enable gas exchange in woody stems."
+  },
+  {
+    "question": "Which process describes the movement of gas from an area of high partial pressure to low partial pressure?",
+    "options": ["Active transport", "Diffusion", "Osmosis", "Facilitated filtration"],
+    "answer": "Diffusion",
+    "explanation": "Diffusion is a passive process that moves oxygen and carbon dioxide down concentration gradients."
+  },
+  {
+    "question": "What is the primary factor that controls human breathing rate?",
+    "options": ["Oxygen levels in the blood", "Carbon dioxide levels in the blood", "Blood pressure in arteries", "Glucose concentration in plasma"],
+    "answer": "Carbon dioxide levels in the blood",
+    "explanation": "Chemoreceptors monitor blood pH and rising CO2 levels to signal the brainstem to alter breathing rates."
+  },
+  {
+    "question": "Which membrane encloses the lungs and reduces friction against the chest wall?",
+    "options": ["Pericardium", "Pleural membrane", "Peritoneum", "Endothelium"],
+    "answer": "Pleural membrane",
+    "explanation": "The double-layered pleural membrane secretes fluid that acts as a lubricant during lung expansion."
+  },
+  {
+    "question": "During cellular respiration, oxygen is directly used in which stage?",
+    "options": ["Glycolysis", "Krebs cycle", "Oxidative phosphorylation", "Fermentation"],
+    "answer": "Oxidative phosphorylation",
+    "explanation": "Oxygen serves as the final electron acceptor at the end of the electron transport chain."
+  },
+  {
+    "question": "What is the end product of glycolysis under anaerobic conditions in human muscle tissue?",
+    "options": ["Ethanol", "Lactic acid", "Pyruvate", "Carbon dioxide"],
+    "answer": "Lactic acid",
+    "explanation": "Without oxygen, muscle cells convert pyruvate into lactic acid to regenerate NAD+."
+  },
+  {
+    "question": "Where in the cell does glycolysis take place?",
+    "options": ["Mitochondrial matrix", "Cristae", "Cytoplasm", "Ribosome"],
+    "answer": "Cytoplasm",
+    "explanation": "Glycolysis breaks down glucose in the cell cytoplasm without requiring organelle membranes."
+  },
+  {
+    "question": "Which organelle is known as the site of aerobic respiration?",
+    "options": ["Chloroplast", "Mitochondrion", "Golgi apparatus", "Endoplasmic reticulum"],
+    "answer": "Mitochondrion",
+    "explanation": "Mitochondria contain the enzymes needed for the Krebs cycle and oxidative phosphorylation."
+  },
+  {
+    "question": "The respiratory surface of an aquatic animal like a fish consists of:",
+    "options": ["Tracheoles", "Gills", "Lungs", "Skin capillaries"],
+    "answer": "Gills",
+    "explanation": "Gills feature high surface area lamellae that extract dissolved oxygen from water via countercurrent exchange."
+  },
+  {
+    "question": "Which gas has a higher percentage in exhaled air compared to inhaled air?",
+    "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Argon"],
+    "answer": "Carbon dioxide",
+    "explanation": "Exhaled air carries metabolic waste carbon dioxide generated during cellular respiration."
+  },
+  {
+    "question": "What function do cilia perform in the human respiratory tract?",
+    "options": ["Absorb oxygen into blood", "Sweep mucus and trapped particles upward", "Contract to change airway size", "Produce surfactant fluid"],
+    "answer": "Sweep mucus and trapped particles upward",
+    "explanation": "Cilia line the respiratory tract, moving mucus and inhaled dirt away from the lungs."
+  },
+  {
+    "question": "Which condition is characterized by the destruction of alveolar walls, reducing gas exchange area?",
+    "options": ["Asthma", "Emphysema", "Bronchitis", "Pneumonia"],
+    "answer": "Emphysema",
+    "explanation": "Emphysema damages alveolar walls, creating larger spaces with less overall surface area."
+  },
+  {
+    "question": "Surfactant inside the alveoli functions to:",
+    "options": ["Kill bacteria", "Reduce surface tension and prevent collapse", "Transport oxygen directly", "Filter dust particles"],
+    "answer": "Reduce surface tension and prevent collapse",
+    "explanation": "Surfactant reduces water surface tension on alveolar walls, enabling them to expand easily."
+  },
+  {
+    "question": "What instrument is used to measure human lung volumes?",
+    "options": ["Sphygmomanometer", "Spirometer", "Stethoscope", "Thermometer"],
+    "answer": "Spirometer",
+    "explanation": "A spirometer records airflow volume inhaled and exhaled during breathing tests."
+  },
+  {
+    "question": "Tidal volume is defined as the:",
+    "options": ["Maximum air inhaled after full exertion", "Air remaining in lungs after maximum exhalation", "Volume of air moved in or out during normal breathing", "Total capacity of both lungs combined"],
+    "answer": "Volume of air moved in or out during normal breathing",
+    "explanation": "Tidal volume measures the amount of air inspired or expired in an unforced, rest state."
+  },
+  {
+    "question": "Residual volume is the volume of air:",
+    "options": ["Remaining in lungs after maximum exhalation", "Inhaled during exercise", "Exhaled during coughing", "Trapped in the trachea during swallowing"],
+    "answer": "Remaining in lungs after maximum exhalation",
+    "explanation": "Residual volume prevents total lung collapse and keeps gas exchange steady between breaths."
+  },
+  {
+    "question": "In insects, gaseous exchange occurs through a network of internal tubes called:",
+    "options": ["Bronchioles", "Tracheae and tracheoles", "Alveoli", "Gills"],
+    "answer": "Tracheae and tracheoles",
+    "explanation": "Insects transport air directly to tissues using spiracles connected to branching tracheal tubes."
+  },
+  {
+    "question": "Opening and closing of stomata in plant leaves is controlled by:",
+    "options": ["Guard cells", "Epidermal cells", "Palisade mesophyll", "Spongy mesophyll"],
+    "answer": "Guard cells",
+    "explanation": "Guard cells swell with water to open the stomatal pore and shrink to close it."
+  },
+  {
+    "question": "High light intensity during the day generally causes stomata to:",
+    "options": ["Close completely", "Open to allow CO2 intake", "Convert into lenticels", "Release oxygen into roots"],
+    "answer": "Open to allow CO2 intake",
+    "explanation": "Light stimulates guard cells to take up potassium ions and water, opening stomata for photosynthesis."
+  },
+  {
+    "question": "Which enzyme converts carbonic acid into water and carbon dioxide in red blood cells?",
+    "options": ["Pepsin", "Carbonic anhydrase", "Amylase", "Lipase"],
+    "answer": "Carbonic anhydrase",
+    "explanation": "Carbonic anhydrase catalyzes the reversible conversion between CO2, water, and carbonic acid."
+  },
+  {
+    "question": "During exhalation, the diaphragm relaxes and assumes a:",
+    "options": ["Flattened shape", "Dome shape", "Ring shape", "Straight horizontal line"],
+    "answer": "Dome shape",
+    "explanation": "Relaxation allows the diaphragm muscle to curve upward into a dome shape."
+  },
+  {
+    "question": "Which component of cigarette smoke reduces the oxygen-carrying capacity of blood?",
+    "options": ["Tar", "Nicotine", "Carbon monoxide", "Arsenic"],
+    "answer": "Carbon monoxide",
+    "explanation": "Carbon monoxide binds to hemoglobin much tighter than oxygen, forming carboxyhemoglobin."
+  },
+  {
+    "question": "What is the net yield of ATP molecules produced per glucose molecule during glycolysis?",
+    "options": ["2 ATP", "4 ATP", "36 ATP", "38 ATP"],
+    "answer": "2 ATP",
+    "explanation": "Glycolysis uses 2 ATP molecules and yields 4 ATP molecules, leaving a net gain of 2 ATP."
+  },
+  {
+    "question": "Anaerobic respiration in yeast cells produces ATP along with:",
+    "options": ["Lactic acid and water", "Ethanol and carbon dioxide", "Glucose and oxygen", "Pyruvate and hydrogen"],
+    "answer": "Ethanol and carbon dioxide",
+    "explanation": "Yeast ferments sugars into alcohol (ethanol) and carbon dioxide gas."
+  },
+  {
+    "question": "Where does the Krebs cycle occur within a eukaryotic cell?",
+    "options": ["Cytoplasm", "Mitochondrial matrix", "Inner mitochondrial membrane", "Nucleolus"],
+    "answer": "Mitochondrial matrix",
+    "explanation": "Enzymes responsible for processing pyruvate derivatives in the Krebs cycle reside in the matrix."
+  },
+  {
+    "question": "The total theoretical ATP yield from full aerobic respiration of one glucose molecule is approximately:",
+    "options": ["2 ATP", "12 ATP", "36 to 38 ATP", "100 ATP"],
+    "answer": "36 to 38 ATP",
+    "explanation": "Complete oxidation through glycolysis, the Krebs cycle, and electron transport yields up to 38 ATP."
+  },
+  {
+    "question": "What happens to limewater when carbon dioxide is bubbled through it?",
+    "options": ["Turns bright blue", "Turns milky/cloudy", "Turns clear yellow", "Remains colorless"],
+    "answer": "Turns milky/cloudy",
+    "explanation": "Carbon dioxide reacts with calcium hydroxide (limewater) to form insoluble calcium carbonate precipitate."
+  },
+  {
+    "question": "Which structure prevents fluid from entering the nasal cavity during swallowing?",
+    "options": ["Soft palate and uvula", "Hard palate", "Epiglottis", "Larynx"],
+    "answer": "Soft palate and uvula",
+    "explanation": "The soft palate moves upward during swallowing to block off the nasopharynx."
+  },
+  {
+    "question": "In plant leaves, where are stomata most abundant in dicotyledonous plants?",
+    "options": ["Upper epidermis", "Lower epidermis", "Vascular bundles", "Waxy cuticle"],
+    "answer": "Lower epidermis",
+    "explanation": "Locating stomata on the shaded lower surface reduces water loss from direct sunlight exposure."
+  },
+  {
+    "question": "What is the function of the cartilage rings in the bronchi?",
+    "options": ["Absorb oxygen", "Keep airways open during pressure changes", "Produce mucus", "Filter dust particles"],
+    "answer": "Keep airways open during pressure changes",
+    "explanation": "Cartilage prevents airway collapse when internal pressure drops during breathing."
+  },
+  {
+    "question": "What term refers to a temporary shortage of oxygen in tissues during intense exercise?",
+    "options": ["Oxygen toxicity", "Oxygen debt", "Hyperventilation", "Asphyxia"],
+    "answer": "Oxygen debt",
+    "explanation": "Oxygen debt requires additional oxygen consumption post-exercise to breakdown accumulated lactic acid."
+  },
+  {
+    "question": "Which respiratory pigment is responsible for storing oxygen in muscle cells?",
+    "options": ["Hemoglobin", "Myoglobin", "Hemocyanin", "Chlorophyll"],
+    "answer": "Myoglobin",
+    "explanation": "Myoglobin has a high affinity for oxygen and stores it specifically within muscle tissues."
+  },
+  {
+    "question": "How does smoking damage the mucociliary escalator?",
+    "options": ["Paralyzes and destroys cilia", "Increases lung surface area", "Stops mucus production", "Strengthens cartilage rings"],
+    "answer": "Paralyzes and destroys cilia",
+    "explanation": "Smoke toxins paralyze cilia, allowing mucus, bacteria, and dust to collect inside airways."
+  },
+  {
+    "question": "Which process converts glucose into pyruvate?",
+    "options": ["Krebs cycle", "Glycolysis", "Fermentation", "Phosphorylation"],
+    "answer": "Glycolysis",
+    "explanation": "Glycolysis splits one 6-carbon glucose molecule into two 3-carbon pyruvate molecules."
+  },
+  {
+    "question": "What gas is released as a byproduct during the Krebs cycle?",
+    "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Methane"],
+    "answer": "Carbon dioxide",
+    "explanation": "Decarboxylation reactions in the matrix release carbon dioxide as metabolic waste."
+  },
+  {
+    "question": "Why must respiratory surfaces be kept moist?",
+    "options": ["To prevent bacterial growth", "Because gases must dissolve in liquid before diffusing", "To warm incoming air", "To cool down internal body temperature"],
+    "answer": "Because gases must dissolve in liquid before diffusing",
+    "explanation": "Oxygen and carbon dioxide can only diffuse efficiently across cell membranes when dissolved in water."
+  },
+  {
+    "question": "What is the name of the central passageway that branches into the left and right main bronchi?",
+    "options": ["Pharynx", "Trachea", "Larynx", "Esophagus"],
+    "answer": "Trachea",
+    "explanation": "The trachea extends down from the larynx before bifurcating into the primary bronchi."
+  },
+  {
+    "question": "Which factor decreases the rate of gas diffusion across the alveolar membrane?",
+    "options": ["Increased membrane thickness", "Increased surface area", "Increased concentration gradient", "Increased blood flow rate"],
+    "answer": "Increased membrane thickness",
+    "explanation": "Thicker membranes increase the diffusion distance, slowing down the rate of gas movement."
+  },
+  {
+    "question": "What happens during hyperventilation?",
+    "options": ["CO2 levels in blood drop significantly", "Oxygen levels in blood drop to zero", "Blood pH becomes overly acidic", "Diaphragm becomes permanently paralyzed"],
+    "answer": "CO2 levels in blood drop significantly",
+    "explanation": "Rapid breathing exhales carbon dioxide faster than cells produce it, raising blood pH."
+  },
+  {
+    "question": "In unicellular organisms like Amoeba, gaseous exchange occurs by direct diffusion across the:",
+    "options": ["Nuclear membrane", "Cell membrane", "Vacuole membrane", "Cell wall"],
+    "answer": "Cell membrane",
+    "explanation": "Small single-celled organisms have a large surface-area-to-volume ratio, allowing simple cell membrane diffusion."
+  },
+  {
+    "question": "Which metabolic pathway operates in both aerobic and anaerobic conditions?",
+    "options": ["Glycolysis", "Krebs cycle", "Electron transport chain", "Oxidative phosphorylation"],
+    "answer": "Glycolysis",
+    "explanation": "Glycolysis does not require oxygen to split glucose and operates in both cellular respiration pathways."
   }
 ]
