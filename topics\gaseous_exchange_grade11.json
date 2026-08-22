@@ -1,0 +1,37 @@
+[
+  {
+    "question": "Which structure in the human respiratory system prevents food from entering the trachea during swallowing?",
+    "options": ["Epiglottis", "Larynx", "Bronchus", "Alveolus"],
+    "answer": "Epiglottis"
+  },
+  {
+    "question": "In humans, gaseous exchange occurs across the thin walls of the:",
+    "options": ["Bronchioles", "Trachea", "Alveoli", "Pleural membrane"],
+    "answer": "Alveoli"
+  },
+  {
+    "question": "Which movement occurs during inhalation in humans?",
+    "options": [
+      "Diaphragm relaxes and moves upwards",
+      "Diaphragm contracts and flattens",
+      "Ribcage moves downwards and inwards",
+      "Volume of the thoracic cavity decreases"
+    ],
+    "answer": "Diaphragm contracts and flattens"
+  },
+  {
+    "question": "Most oxygen is transported in human blood by binding to:",
+    "options": ["Blood plasma", "Hemoglobin in red blood cells", "White blood cells", "Platelets"],
+    "answer": "Hemoglobin in red blood cells"
+  },
+  {
+    "question": "Which adapted feature of alveoli increases the rate of gaseous exchange?",
+    "options": [
+      "A small surface area and thick walls",
+      "A large surface area and thin, moist walls",
+      "A dry surface with limited blood capillaries",
+      "Thick muscular walls with cartilage rings"
+    ],
+    "answer": "A large surface area and thin, moist walls"
+  }
+]
